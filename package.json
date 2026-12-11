@@ -11,7 +11,7 @@
   "dependencies": {
     "ejs": "^3.0.1",
     "express": "^5.2.1",
-    "mongoose": "^6.13.9",
+    "mongoose": "^9.13.4",
     "shortid": "^2.2.15"
   },
   "devDependencies": {
